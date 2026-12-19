@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b12">
+  <meta name="description" content="A little birthday surprise, made just for you.">
+  <title>For Someone Special | A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__glow ambient__glow--one"></div>
+    <div class="ambient__glow ambient__glow--two"></div>
+    <div class="star-field" id="starField"></div>
+    <div class="float-field" id="floatField"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="A little birthday surprise">a little <span>love note</span></a>
+    <div class="topbar__right">
+      <span class="scene-count" id="sceneCount" aria-live="polite">01 <i>/</i> 05</span>
+      <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Play background music">
+        <span class="music-toggle__icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="music-toggle__label">Music off</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="experience" id="experience">
+    <section class="scene scene--opening is-active" data-scene="0" aria-labelledby="openingTitle">
+      <div class="opening-copy scene-content">
+        <p class="eyebrow"><span class="eyebrow__line"></span> a day made for you <span class="eyebrow__line"></span></p>
+        <h1 id="openingTitle">Meri Zindagi Tumhare Naam <span class="title-heart" aria-hidden="true">❤️</span></h1>
+        <p class="opening-copy__sub">I Have Something Special For You...</p>
+        <button class="button button--primary" type="button" data-next>
+          <span>Open Your Surprise 💌</span><span class="button__icon" aria-hidden="true">↗</span>
+        </button>
+        <p class="opening-copy__note">made with a little bit of magic <span aria-hidden="true">✦</span></p>
+      </div>
+      <div class="opening-art" aria-hidden="true">
+        <div class="orbit orbit--outer"></div><div class="orbit orbit--inner"></div>
+        <div class="heart-aura"><span class="heart-aura__heart">♥</span></div>
+        <span class="orbit-spark orbit-spark--one">✦</span><span class="orbit-spark orbit-spark--two">✧</span>
+        <span class="orbit-spark orbit-spark--three">·</span><span class="orbit-spark orbit-spark--four">✦</span>
+        <span class="art-caption">for you, always</span>
+      </div>
+      <span class="side-note" aria-hidden="true">A MOMENT JUST FOR YOU</span>
+    </section>
+
+    <section class="scene scene--secret" data-scene="1" aria-labelledby="secretTitle" aria-hidden="true" inert>
+      <div class="scene-content centered-content">
+        <p class="eyebrow"><span class="eyebrow__line"></span> before the candles <span class="eyebrow__line"></span></p>
+        <div class="heart-rain" aria-hidden="true"><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span></div>
+        <h2 id="secretTitle" class="script-heading">Kuch kehne se pehle...</h2>
+        <p class="secret-line">Tum meri zindagi ke bohat khaas insaan ho. ❤️</p>
+        <p class="quiet-note">Tumhari khushi mere liye bohat maayne rakhti hai.</p>
+        <button class="button button--outline" type="button" data-next><span>Keep going</span><span class="button__icon" aria-hidden="true">→</span></button>
+      </div>
+      <span class="side-note" aria-hidden="true">SOME THINGS DESERVE TO BE SAID</span>
+    </section>
+
+    <section class="scene scene--birthday" data-scene="2" aria-labelledby="birthdayTitle" aria-hidden="true" inert>
+      <div class="scene-content centered-content birthday-content">
+        <p class="eyebrow"><span class="eyebrow__line"></span> make a wish <span class="eyebrow__line"></span></p>
+        <div class="cake-wrap" aria-label="A birthday cake with glowing candles">
+          <span class="cake-spark cake-spark--one" aria-hidden="true">✦</span><span class="cake-spark cake-spark--two" aria-hidden="true">✧</span>
+          <div class="cake-candles" aria-hidden="true"><span class="candle"><i></i></span><span class="candle candle--center"><i></i></span><span class="candle"><i></i></span></div>
+          <div class="cake cake--top"><span class="icing-drip"></span><span class="cake-berry">♥</span></div>
+          <div class="cake cake--bottom"><span class="cake-piping">· &nbsp; · &nbsp; · &nbsp; · &nbsp; ·</span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <h2 id="birthdayTitle" class="birthday-title">Happy Birthday, My Love 💕</h2>
+        <p class="birthday-sub">Tumhara har aane wala din khushiyon aur roshni se bhara ho.</p>
+        <button class="button button--primary" type="button" data-next><span>There's a letter for you</span><span class="button__icon" aria-hidden="true">→</span></button>
+      </div>
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+      <span class="side-note" aria-hidden="true">HERE'S TO YOUR NEXT CHAPTER</span>
+    </section>
+
+    <section class="scene scene--letter" data-scene="3" aria-labelledby="letterTitle" aria-hidden="true" inert>
+      <div class="letter-layout scene-content">
+        <div class="letter-intro">
+          <p class="eyebrow"><span class="eyebrow__line"></span> tumhari yaadon ke naam</p>
+          <h2 id="letterTitle">Meri <em>pasandeeda</em><br>tasveerein.</h2>
+          <p class="letter-intro__aside">Har tasveer ke saath<br>ek chhota sa khat.</p>
+          <span class="letter-stamp" aria-hidden="true">with<br>love <i>♥</i></span>
+        </div>
+        <div class="memory-section">
+          <div class="memory-heading"><div><p class="eyebrow"><span class="eyebrow__line"></span> sirf tumhare liye</p><h3>Chaar <em>khaas lamhe.</em></h3></div><p class="memory-heading__note">Har tasveer par click karo,<br>mera ek khat parho.</p></div>
+          <div class="memory-grid">
+            <button class="memory memory--one" type="button" data-photo="0" aria-label="Tasveer 1, pehla khat kholo"><img src="images/photo%201.jpeg" alt="Tasveer 1, tumhari khaasiyat" loading="lazy"><span class="memory-heart" aria-hidden="true">♥</span><span class="memory-caption"><span>01</span> tumhari khaasiyat</span></button>
+            <button class="memory memory--two" type="button" data-photo="1" aria-label="Tasveer 2, doosra khat kholo"><img src="images/photo%202.jpeg" alt="Tasveer 2, tumhari muskurahat" loading="lazy"><span class="memory-heart" aria-hidden="true">♥</span><span class="memory-caption"><span>02</span> tumhari muskurahat</span></button>
+            <button class="memory memory--three" type="button" data-photo="2" aria-label="Tasveer 3, teesra khat kholo"><img src="images/photo%203.jpeg" alt="Tasveer 3, mere dil mein tum" loading="lazy"><span class="memory-heart" aria-hidden="true">♥</span><span class="memory-caption"><span>03</span> mere dil mein tum</span></button>
+            <button class="memory memory--four" type="button" data-photo="3" aria-label="Tasveer 4, chautha khat kholo"><img src="images/photo%204.jpeg" alt="Tasveer 4, meri dua tumhare liye" loading="lazy"><span class="memory-heart" aria-hidden="true">♥</span><span class="memory-caption"><span>04</span> meri dua tumhare liye</span></button>
+          </div>
+          <p class="memory-tip">Apni tasveer lagane ke liye har photo ka <code>src</code> badal dein.</p>
+        </div>
+        <div class="letter-next"><span>Agla khubsurat paighaam tumhara intezar kar raha hai</span><button class="button button--primary" type="button" data-next><span>Aage chalo</span><span class="button__icon" aria-hidden="true">→</span></button></div>
+      </div>
+      <span class="side-note" aria-hidden="true">SAVED IN MY HEART</span>
+    </section>
+
+    <section class="scene scene--last-surprise" data-scene="4" aria-labelledby="lastTitle" aria-hidden="true" inert>
+      <div class="scene-content centered-content final-content">
+        <div class="final-heart" aria-hidden="true"><span>♥</span><i></i></div>
+        <p class="eyebrow"><span class="eyebrow__line"></span> tumhare liye ek aakhri tohfa <span class="eyebrow__line"></span></p>
+        <h2 id="lastTitle" class="last-title">Click For One Last Surprise 💝</h2>
+        <button class="button button--primary" type="button" data-next><span>Ek Aakhri Baat ❤️</span><span class="button__icon" aria-hidden="true">→</span></button>
+      </div>
+      <span class="side-note" aria-hidden="true">SIRF TUMHARE LIYE</span>
+    </section>
+
+    <section class="scene scene--final" data-scene="5" aria-labelledby="finalTitle" aria-hidden="true" inert>
+      <div class="scene-content centered-content final-content final-letter-content">
+        <p class="eyebrow"><span class="eyebrow__line"></span> dil se likha hua <span class="eyebrow__line"></span></p>
+        <div class="envelope" id="finalEnvelope" aria-hidden="true"><span class="envelope__heart">♥</span><span class="envelope__letter"></span></div>
+        <h2 id="finalTitle" class="script-heading">Meri jaan ke naam...</h2>
+        <article class="final-paper" aria-label="Aakhri khat">
+          <p class="final-letter-text" id="finalLetterText" aria-live="polite"></p>
+          <span class="typing-cursor" id="finalTypingCursor" aria-hidden="true"></span>
+        </article>
+        <button class="button button--outline button--restart" type="button" id="restart"><span>Dobara parho</span><span class="button__icon" aria-hidden="true">↻</span></button>
+      </div>
+      <span class="side-note" aria-hidden="true">HAMESHA TUMHARA</span>
+    </section>
+  </main>
+
+  <dialog class="love-letter-dialog" id="loveLetterDialog" aria-labelledby="photoLetterTitle">
+    <div class="photo-letter-envelope" aria-hidden="true"><span>♥</span></div>
+    <p class="eyebrow"><span class="eyebrow__line"></span> tumhare naam ek khat</p>
+    <h2 id="photoLetterTitle" class="script-heading">Meri khaas ladki...</h2>
+    <p class="photo-letter-copy" id="photoLetterCopy"></p>
+    <div class="photo-letter-actions">
+      <button class="button button--outline" type="button" id="closePhotoLetter">Gallery mein wapas</button>
+      <button class="button button--primary" type="button" id="nextPhotoLetter"><span>Agla khat</span><span class="button__icon" aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+
+  <nav class="scene-nav" aria-label="Surprise navigation">
+    <button class="scene-nav__back" id="backButton" type="button" aria-label="Go to previous scene" disabled>← <span>Back</span></button>
+    <div class="scene-dots" id="sceneDots" aria-label="Scene progress"></div>
+    <span class="scene-nav__hint">TAKE YOUR TIME <span aria-hidden="true">♥</span></span>
+  </nav>
+  <div class="transition-veil" id="transitionVeil" aria-hidden="true"><span>♥</span></div>
+</body>
+</html>
